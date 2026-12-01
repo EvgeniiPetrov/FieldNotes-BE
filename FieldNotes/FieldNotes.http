@@ -1,0 +1,6 @@
+@FieldNotes_HostAddress = http://localhost:5207
+
+GET {{FieldNotes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
